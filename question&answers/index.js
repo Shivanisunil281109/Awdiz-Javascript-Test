@@ -1,11 +1,7 @@
-// For Loop Practice Questions (10)
-// Question 1
+// Question 1: Print numbers from 100 to 1
 
-// Print numbers from 1 to 20 using a for loop.
-
-
-for(let i=1; i<=20; i++){
-    console.log(i)
+for(let i = 100; i >= 1; i--){
+    console.log(i);
 }
 
 
@@ -13,263 +9,178 @@ for(let i=1; i<=20; i++){
 
 
 
-
-
-
-
-// Question 2
-
-// Print numbers from 50 to 100.
-
-// for(let i=50; i<=100; i++){
-//     console.log(i)
-// }
-
-// Question 3
-
-// Print all even numbers between 1 and 50.
-
-
-
-
-let evencount =0;
-
-for( let i=1; i<=50;i++){
-   if(i%2 ===0){
-      evencount++;
- 
-  
-}
-}
-
-console.log(evencount,"evencount");
-
-
-
-
-// Question 4
-
-// Print all odd numbers between 1 and 50.
-
-for(let i=1; i<=50;i++){
-    if(i%2 === 0){
-        console.log(even);
+// // Question 2: Print numbers between 1 and 100 divisible by 7
+for(let i = 1; i <= 100; i++){
+    if(i % 7 === 0){
+        console.log(i);
     }
 }
 
 
 
-let oddcount =0;
-
-for( let i=1; i<=50;i++)
-    {
-   if(i%2 ===0){
-      oddcount++;
- 
-  
-// }
-// }
-// console.log(oddcount,"oddcount");
 
 
 
+// // Question 3: Find the sum of odd numbers between 1 and 50
+let sum = 0;
 
-
-// Question 5
-
-// Find the sum of numbers from 1 to 100.
- let sum=0;
-for (let i=1; i<=100;i++)
-    {   sum = sum+i;
+for(let i = 1; i <= 50; i++){
+    if(i % 2 !== 0){
+        sum += i;
+    }
 }
- console.log(sum,"sum")
+
+console.log("Sum =", sum);
 
 
 
 
 
 
-// Question 6
 
-// Count how many numbers are divisible by 5 between 1 and 100.
 
+// // Question 4: Multiplication Table
+let num = 5;
+
+for(let i = 1; i <= 10; i++)
+{
+    console.log(`${num} x ${i} = ${num * i}`);
+}
+
+
+
+
+
+
+
+
+// // Question 5: Count numbers divisible by 10 between 1 and 500
 let count = 0;
 
-for(let i = 1; i <= 100; i++){
-
-    if(i % 5 === 0){
+for(let i = 1; i <= 500; i++){
+    if(i % 10 === 0){
         count++;
     }
 }
+console.log(count);
 
 
 
+ // Question 6: Print numbers from 1 to 100 except divisible by 3
+for(let i = 1; i <= 100; i++){
+    if(i % 3 === 0){
+        continue;
+    }
 
-// Question 7
-
-// Print the multiplication table of 7.
-
-
-for(i=1; i<=10; i++)
-    {
-    console.log("7*",i,"=",7*1);
-
+    console.log(i);
 }
 
 
 
-// Question 8
-
-// Print numbers from 20 to 1 in reverse order.
-// const number =[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];
-// const output =number.reverse(number);
-// console.log(output,"output");
-
-// Question 9
-
-// Find the total count of even and odd numbers between 1 and 200.
 
 
 
-let evencount =0;
-let oddcount = 0;
 
-for( let i=1; i<=200;i++){
-   if(i%2 ===0){
-      evencount++;
-   }else{
-      oddcount++;
-   }
-}
-console.log(evencount,"evencount");
-console.log(oddcount,"oddcount");
+// Question 8: Pattern
+for(let i = 1; i <= 5; i++){
+    let star = "";
 
+    for(let j = 1; j <= i; j++){
+        star += "*";
+    }
 
-
-// Question 10
-
-// Print the square of numbers from 1 to 10.
-// Example:
-
-// 1 -> 1
-// 2 -> 4
-// 3 -> 9
-
-for(let i=1; i<=10;i++);
-{
-(squre=i*i)
-{console.log(square)
-
-}
+    console.log(star);
 }
 
 
 
-// If-Else Practice Questions (10)
-// Question 1
 
-// Check if a number is even or odd.
+// Question 9: Sum of Digits
+let num = 1234;
+let sum = 0;
 
-
-
-
-
-
-const number = 15;
-
-if(number % 2 === 0){
-    console.log("Even Number");
-}else{
-    console.log("Odd Number");
+while(num > 0){
+    sum += num % 10;
+    num = Math.floor(num / 10);
 }
-    
+
+console.log(sum);
 
 
 
 
 
 
-// Question 2
 
-// Check whether a person is eligible for a driving license:
+// Question 10: Reverse a Number
+let num = 12345;
+let reverse = 0;
 
-// Age > 18 → Eligible
-// Age == 18 → Learner License
-// Age < 18 → Not Eligible
-// Question 3\
-
-
-
-const  age =21;
-if(age>18)
-   {
-   console.log("Eligible")
+while(num > 0){
+    let digit = num % 10;
+    reverse = reverse * 10 + digit;
+    num = Math.floor(num / 10);
 }
-else if(age===18)
-{
-console.log("learner Licence")
+
+console.log(reverse);
+
+
+
+
+
+
+// If-Else Questions
+// Question 11: Divisible by 2, 3, Both or Neither
+let num = 12;
+
+if(num % 2 === 0 && num % 3 === 0){
+    console.log("Divisible by both 2 and 3");
+}
+else if(num % 2 === 0){
+    console.log("Divisible by 2");
+}
+else if(num % 3 === 0){
+    console.log("Divisible by 3");
 }
 else{
-   console.log("Not Eligible");
+    console.log("Not divisible by both");
 }
 
 
 
 
 
+// Question 12: Grading System
+let marks = 85;
 
-
-
-// Check whether a student has passed or failed:
-
-// Marks >= 35 → Pass
-// Marks < 35 → Fail
-// Question 4
-
-const  marks =40;
-if(marks>=35)
-   {
-   console.log("Pass")
+if(marks >= 90){
+    console.log("A Grade");
 }
-else 
-{
-console.log("Fail")
+else if(marks >= 75){
+    console.log("B Grade");
 }
-
-
-const  marks =30;
-if(marks>=35)
-   {
-   console.log("Pass")
+else if(marks >= 50){
+    console.log("C Grade");
 }
-else
-{
-console.log("Fail")
+else if(marks >= 35){
+    console.log("D Grade");
 }
-
-
-
-
-// Check whether a number is positive, negative, or zero.
-
-
-// Question 5
-
-// Check whether a person can vote:
-
-// Age >= 18 → Can Vote
-// Otherwise → Cannot Vote
-
-
-const  age =21;
-
-if(age>18)
-   {
-   console.log("can vote")
-}
-
 else{
-   console.log("cannot  vote");
+    console.log("Fail");
+}
+
+
+
+
+
+// Question 13: Marriage Eligibility
+let age = 25;
+
+if(age >= 21){
+    console.log("Eligible");
+}
+else{
+    console.log("Not Eligible");
 }
 
 
@@ -278,233 +189,74 @@ else{
 
 
 
-// Question 6
+// Question 13: Marriage Eligibility
+let age = 25;
 
-
-
-// Check which number is greater between two numbers.
-
-// Question 7
-
-// Check whether a year is a leap year or not.
-// (Hint: divisible by 4)
-
-// Question 8
-
-// Check whether a user has completed an assignment.
-
-// true → "Good Job!"
-// false → "Please Complete It"
-// Question 9
-
-// Check whether a number is divisible by both 3 and 5.
-
-// Question 10
-
-// Check whether a user can enter a movie:
-
-// Age >= 18 → Entry Allowed
-// Otherwise → Entry Denied
-// Switch Practice Questions (10)
-// Question 1
-
-// Create a switch statement for fruits:
-
-// Apple
-// Mango
-// Banana
-// Default: "Fruit Not Available"
-
-var fruits= mango;
-
-switch() = (fruits);
-{
-
- case 1 ="Apple";
-console.log(mango);
-
-
-case 2 = "banana" ;
-console.log(banana);
-
-default console.log (Fruit Not Available);
+if(age >= 21){
+    console.log("Eligible");
+}
+else{
+    console.log("Not Eligible");
+}
 
 
 
 
+// Question 14: Largest Among Three Numbers
+let a = 10;
+let b = 50;
+let c = 30;
+
+if(a >= b && a >= c){
+    console.log(a);
+}
+else if(b >= a && b >= c){
+    console.log(b);
+}
+else{
+    console.log(c);
+}
 
 
-// }
-
- 
-
-// Question 2
-
-// Create a switch statement for weekdays:
-
-// Monday
-// Tuesday
-// Wednesday
-// Default: "Invalid Day"
 
 
-// let weekdays= monday;
+// Question 15: Username and Password
+let username = "admin";
+let password = "12345";
 
-// switch(weekdays)
-// {
-
- 
- case 1 ="Monday"
-console.log(monday);
-
-case 2 = "tuesday" ;
-console.log(tuesday);
-
-case 2 = "wednesday" ;
-console.log(wednesday);
- 
-default () console.log ("Invalid Day");
-
-
+if(username === "admin" && password === "12345"){
+    console.log("Login Successful");
+}
+else{
+    console.log("Invalid Login");
 }
 
 
 
 
 
-// Question 3
+// Question 16: Calculator Using Switch
+let num1 = 10;
+let num2 = 5;
+let operator = "+";
 
-// Create a switch statement for months:
+switch(operator){
+    case "+":
+        console.log(num1 + num2);
+        break;
 
-// January
-// February
-// March
-// Default: "Month Not Found"
-// Question 4
+    case "-":
+        console.log(num1 - num2);
+        break;
 
+    case "*":
+        console.log(num1 * num2);
+        break;
 
+    case "/":
+        console.log(num1 / num2);
+        break;
 
-
-// Create a switch statement for grades:
-
-// A → Excellent
-// B → Good
-// C → Average
-// D → Needs Improvement
-// Default → Invalid Grade
-// Question 5
-
-
-
-// Create a switch statement for traffic lights:
-
-// Red → Stop
-// Yellow → Wait
-// Green → Go
-// Default → Invalid Signal
-// Question 6
-
-// Create a switch statement for subjects:
-
-// Math
-// Science
-// English
-// Default → Subject Not Available
-// Question 7
-
-// Create a switch statement for payment methods:
-
-// UPI
-// Card
-// Cash
-// Default → Payment Method Not Supported
-// Question 8
-
-// Create a switch statement for seasons:
-
-// Summer
-// Winter
-// Rainy
-// Default → Unknown Season
-// Question 9
-
-// Create a switch statement for menu options:
-
-// 1 → View Profile
-// 2 → Edit Profile
-// 3 → Logout
-// Default → Invalid Option
-// Question 10
-
-// Create a switch statement for programming languages:
-
-// JavaScript
-// Python
-// Java
-// Default → Language Not Supported
-// Bonus Questions (Mix of Loop + If-Else)
-// Question 1
-
-// Print numbers from 1 to 100 and display:
-
-// "Even" if number is even
-// "Odd" if number is odd
-
-
-
-
-
-
-
-let evencount =0;
-
-for( let i=1; i<=100;i++){
-   if(i%2 ===0){
-      evencount++;
- 
-  
+    default:
+        console.log("Invalid Operator");
 }
-}
-
-// console.log(evencount,"evencount");
-
-
-
-
-let oddcount =0;
-
-for( let i=1; i<=100;i++){
-   if(i%2 ===0){
-      oddcount++;
- 
-  
-}
-}
-
-// console.log(oddcount,"oddcount");
-
-
-
-// Question 2
-
-// Find how many numbers between 1 and 100 are divisible by 3.
-
-
-for(i=1; i<=100; i++;){
-
-}
-
-// Question 3
-
-// Print all numbers from 1 to 50 that are divisible by both 2 and 5.
-
-// Question 4
-
-// Calculate the total sum of all even numbers between 1 and 100.
-
-// Question 5
-
-// Print numbers from 1 to 30 and for each number:
-
-// If divisible by 3 → Print "Fizz"
-// Otherwise → Print the number itself.
