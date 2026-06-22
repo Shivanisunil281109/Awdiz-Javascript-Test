@@ -260,3 +260,49 @@ switch(operator){
     default:
         console.log("Invalid Operator");
 }
+
+
+
+// Question 18: User Roles
+let role = "teacher";
+
+switch(role){
+    case "admin":
+        console.log("Full Access");
+        break;
+
+    case "teacher":
+        console.log("Manage Students");
+        break;
+
+    case "student":
+        console.log("View Courses");
+        break;
+
+    default:
+        console.log("Access Denied");
+}
+
+
+// Question 20: Count Even, Odd and Divisible by 5
+let evenCount = 0;
+let oddCount = 0;
+let divisibleBy5 = 0;
+
+for(let i = 1; i <= 200; i++){
+
+    if(i % 2 === 0){
+        evenCount++;
+    }
+    else{
+        oddCount++;
+    }
+
+    if(i % 5 === 0){
+        divisibleBy5++;
+    }
+}
+
+console.log("Even =", evenCount);
+console.log("Odd =", oddCount);
+console.log("Divisible by 5 =", divisibleBy5);
